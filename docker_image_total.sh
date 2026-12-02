@@ -8,4 +8,3 @@ END {
     total = g * 1024 + m + k / 1024
     printf "총 이미지 용량: %.2f MB\n", total
 }'
-

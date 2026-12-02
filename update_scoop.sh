@@ -6,7 +6,7 @@
 # ==========================
 
 # Usage:
-#   ./scoop_auto_update.sh [log_directory]
+#   ./update_scoop.sh [log_directory]
 # Default log dir: ./logs
 
 # ────────────────────────────────
